@@ -1,0 +1,12 @@
+# Build artifacts & local caches
+build/
+.build/
+.swiftpm/
+*.app/
+*.iconset/
+*.log
+.DS_Store
+
+# Generated resources (recreated by scripts/build_and_install.sh)
+Resources/Templates/
+Resources/AppIcon.icns
